@@ -1,0 +1,25 @@
+# Packaged skill files
+*.skill
+
+# Build directory
+builds/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Editor files
+*.swp
+*.swo
+.vscode/
+.idea/
+*.sublime-*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
